@@ -1,5 +1,5 @@
 **Note: All of the listed below, have the ability to return all available properties when replacing the specified property with "all"  
-Every equipment inherits from [DeviceInfo](https://bitbucket.org/Isbeorn/nina/src/9e9dc6d0e15b9198d02ee018d8f05e2b0169dbae/NINA.Equipment/Equipment/DeviceInfo.cs?at=release%2F2.0) you can also get information from  
+Every device inherits from [DeviceInfo](https://bitbucket.org/Isbeorn/nina/src/9e9dc6d0e15b9198d02ee018d8f05e2b0169dbae/NINA.Equipment/Equipment/DeviceInfo.cs?at=release%2F2.0) you can also get information from  
 The resources should be called in lowercase (eg. /api/get/profile/active)  
 General form: /api/get/{resource}/{action/id}**
 
