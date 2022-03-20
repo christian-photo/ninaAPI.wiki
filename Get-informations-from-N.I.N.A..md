@@ -15,7 +15,9 @@ General form: /api/get/{resource}/{action/id}**
 | Safetymonitor | [Link](https://bitbucket.org/Isbeorn/nina/src/9e9dc6d0e15b9198d02ee018d8f05e2b0169dbae/NINA.Equipment/Equipment/MySafetyMonitor/SafetyMonitorInfo.cs?at=release%2F2.0) |
 | Flatdevice | [Link](https://bitbucket.org/Isbeorn/nina/src/9e9dc6d0e15b9198d02ee018d8f05e2b0169dbae/NINA.Equipment/Equipment/MyFlatDevice/FlatDeviceInfo.cs?at=release%2F2.0) |
 | Switch | [Link](https://bitbucket.org/Isbeorn/nina/src/9e9dc6d0e15b9198d02ee018d8f05e2b0169dbae/NINA.Equipment/Equipment/MySwitch/SwitchInfo.cs?at=release%2F2.0) | 
-| Profile | Either "all" (short information about every profile) or "active" for detailed information about the active profile |
+| profile | Either "all" (short information about every profile) or "active" for detailed information about the active profile |
 | history | Either "all" (information about every picture in the Image history) or an integer to get information about the image at this index. "count" to get the count of images in the history |
+| sequence | Either "all" (returns all targets) or an integer to get informations about the target at this index. "count" to get the count of targets in the sequence.
+
 
 
