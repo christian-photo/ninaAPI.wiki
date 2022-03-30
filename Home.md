@@ -5,4 +5,4 @@ This is a plugin for an advanced API for the imaging software [Nighttime imaging
 
 **The resources should be called in lowercase (eg. /api/get/profile/active)  
 General form: /api/{get/set}/{resource}/{action/id}  
-with api key: /api/{get/set}/{resource}/{action/id}?apikey={insert api key here}**
+with API key: You have to send the API key over the request header (apikey = <your_key>)**
