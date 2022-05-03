@@ -17,5 +17,16 @@ Every device inherits from [DeviceInfo](https://bitbucket.org/Isbeorn/nina/src/9
 | history | Either "all" (information about every picture in the Image history) or an integer to get information about the image at this index. "count" to get the count of images in the history |
 | sequence | Either "all" (returns all targets) or an integer to get informations about the target at this index. "count" to get the count of targets in the sequence. "image" to get the latest captured image (base64 encoded jpg)
 
+---
 
+## Profile ("api/get/profile"):
+URL parameters: 
+- parameter: active / all
 
+## Imagehistory ("api/get/history"):
+URL parameters:
+- property: count / list
+- parameter: any integer (the index of the ImageHistoryPoint, -1 for all)
+
+## Sequence ("api/get/sequence"):
+URL parameters:
