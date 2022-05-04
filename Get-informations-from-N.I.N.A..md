@@ -21,7 +21,7 @@ Every device inherits from [DeviceInfo](https://bitbucket.org/Isbeorn/nina/src/9
 
 ## Profile ("api/get/profile"):
 URL parameters: 
-- parameter: active / all
+- property: active / all
 
 ## Imagehistory ("api/get/history"):
 URL parameters:
