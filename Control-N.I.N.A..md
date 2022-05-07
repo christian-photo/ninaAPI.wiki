@@ -7,3 +7,10 @@ All equipment can: "connect" and "disconnect"
 | Camera | "abortexposure" stops the running exposure |
 | Telescope | "park" and "unpark" |
 | Guider |"start" and "stop", starts or stops guiding |
+
+## Profile ("api/set/profile"):
+URL parameters:
+- property: switch / change-value
+- parameter: switch -> the profile ID  
+             change-value -> path to the property using '-' as seperator e.g. (CameraSettings-PixelSize)
+- value: the value to be set
