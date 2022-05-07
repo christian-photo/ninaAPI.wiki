@@ -13,4 +13,4 @@ URL parameters:
 
 ## Equipment ("api/get/equipment"):
 URL parameters:
-- property: camera / telescope / focuser / filterwheel / guider / dome / rotator / safteymonitor / flatdevice / switch
+- property: camera / telescope / focuser / filterwheel / guider / dome / rotator / safteymonitor / flatdevice / switch / image (returns the latest captured image)
