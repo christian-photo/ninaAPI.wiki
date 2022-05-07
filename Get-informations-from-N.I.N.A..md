@@ -30,3 +30,8 @@ URL parameters:
 
 ## Sequence ("api/get/sequence"):
 URL parameters:
+- property: list
+
+## Equipment ("api/get/equipment"):
+URL parameters:
+- property: camera / telescope / focuser / filterwheel / guider / dome / rotator / safteymonitor / flatdevice / switch
