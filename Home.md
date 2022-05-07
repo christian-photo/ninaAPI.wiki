@@ -4,3 +4,5 @@ This is a plugin for an advanced API for the imaging software [Nighttime imaging
 [Here](https://github.com/rennmaus-coder/ninaAPI/wiki/Control-N.I.N.A.) you can see, how you can do things with N.I.N.A.  
 
 with API key: You have to send the API key over the request header (apikey = <your_key>)
+
+all images are sent as png (base64 encoded)
