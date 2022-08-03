@@ -1,5 +1,3 @@
-All equipment can: "connect" and "disconnect"
-
 | Resource | Action |
 |----------|--------|
 | Sequence | "start", "stop" (only works if the sequence was started using the "start" action |
@@ -10,15 +8,15 @@ All equipment can: "connect" and "disconnect"
 
 ## Profile ("api/profile"):
 POST parameters:
-- property: switch / change-value
-- parameter: switch -> the profile ID  
+- Device: switch / change-value
+- Action: switch -> the profile ID  
              change-value -> path to the property using '-' as seperator e.g. (CameraSettings-PixelSize)
-- value: the value to be set
+- Parameter[0]: the value to be set
 
 ## Equipment ("api/equipment"):
 POST parameters:
-- property: camera / telescope / focuser / rotator / filterwheel / dome / switch / guider / flatdevice / safetymonitor / sequence / application
-- parameter:
+- Device: camera / telescope / focuser / rotator / filterwheel / dome / switch / guider / flatdevice / safetymonitor / sequence / application
+- Action:
     - camera: connect / disconnect / abort-exposure
     - telescope: connect / disconnect / park / unpark
     - focuser: connect / disconnect / auto-focus
@@ -30,7 +28,7 @@ POST parameters:
     - safteymonitor: connect / disconnect
     - sequence: start / stop
     - application: screenshot (png) / switch (switches the current application tab)
-- value:
+- Parameter[0]:
     - application: switch: equipment / skyatlas / framing / flatwizard / sequencer / imaging / options
 
 
