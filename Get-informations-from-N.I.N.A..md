@@ -1,16 +1,16 @@
-## Profile ("api/get/profile"):
+## Profile ("api/profile"):
 URL parameters: 
 - property: active / all
 
-## Imagehistory ("api/get/history"):
+## Imagehistory ("api/history"):
 URL parameters:
 - property: count / list
 - parameter: any integer (the index of the ImageHistoryPoint, -1 for all)
 
-## Sequence ("api/get/sequence"):
+## Sequence ("api/sequence"):
 URL parameters:
 - property: list
 
-## Equipment ("api/get/equipment"):
+## Equipment ("api/equipment"):
 URL parameters:
 - property: camera / telescope / focuser / filterwheel / guider / dome / rotator / safteymonitor / flatdevice / switch / image (returns the latest captured image)
