@@ -32,3 +32,14 @@ POST parameters:
     - application: screenshot (png) / switch (switches the current application tab)
 - value:
     - application: switch: equipment / skyatlas / framing / flatwizard / sequencer / imaging / options
+
+
+The class POST will get deserialized into: 
+```cs
+    public class POSTData
+    {
+        public string Device { get; set; }
+        public string Action { get; set; }
+        public List<object> Parameter { get; set; }
+    }
+```
