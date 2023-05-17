@@ -18,10 +18,11 @@ POST parameters:
     - guider: connect / disconnect / start / stop
     - flatdevice: connect / disconnect
     - safteymonitor: connect / disconnect
-    - sequence: start / stop
+    - sequence: start / stop / load
     - application: screenshot (png) / switch (switches the current application tab)
 - Parameter[0]:
     - application: switch: equipment / skyatlas / framing / flatwizard / sequencer / imaging / options
+    - sequence: load: <id associated with the sequence>
 
 
 The class POST will get deserialized into: 
