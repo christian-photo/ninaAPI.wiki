@@ -18,7 +18,7 @@ POST parameters:
     - guider: connect / disconnect / start / stop
     - flatdevice: connect / disconnect
     - safteymonitor: connect / disconnect
-    - sequence: start / stop / load / settarget
+    - sequence: start / stop
     - application: screenshot (png) / switch (switches the current application tab)
 - Parameter[0]:
     - application: switch: equipment / skyatlas / framing / flatwizard / sequencer / imaging / options
