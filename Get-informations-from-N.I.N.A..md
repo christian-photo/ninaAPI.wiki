@@ -9,7 +9,7 @@ URL parameters:
 
 ## Sequence ("api/sequence"):
 URL parameters:
-- property: current / id (returns all available sequences with their ids)
+- property: list (returns the currently running sequence)
 
 ## Equipment ("api/equipment"):
 URL parameters:
