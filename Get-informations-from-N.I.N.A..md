@@ -13,5 +13,6 @@ URL parameters:
 
 ## Equipment ("api/equipment"):
 URL parameters:
-- property: camera / telescope / focuser / filterwheel / guider / dome / rotator / safteymonitor / flatdevice / switch / image (returns the latest captured image)
+- property: camera / telescope / focuser / filterwheel / guider / dome / rotator / safteymonitor / flatdevice / switch / image / weather
 - parameter: image -> the quality of the jpg (0-100), -1 for fullsize png
+- index: image -> index of the image in history to return, -1 for latest
