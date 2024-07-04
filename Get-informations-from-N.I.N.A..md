@@ -4,7 +4,7 @@ URL parameters:
 
 ## Imagehistory ("api/history"):
 URL parameters:
-- property: count / list
+- property: count / list (gets information about an image at the specified index)
 - parameter: any integer (the index of the ImageHistoryPoint, -1 for all)
 
 ## Sequence ("api/sequence"):
@@ -14,5 +14,5 @@ URL parameters:
 ## Equipment ("api/equipment"):
 URL parameters:
 - property: camera / telescope / focuser / filterwheel / guider / dome / rotator / safteymonitor / flatdevice / switch / image / weather
-- parameter: image -> the quality of the jpg (0-100), -1 for fullsize png
-- index: image -> index of the image in history to return, -1 for latest
+- parameter: the quality of the image (0-100), -1 for fullsize png
+- index: index of the image in history to return, -1 for latest
