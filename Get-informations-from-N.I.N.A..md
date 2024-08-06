@@ -1,5 +1,5 @@
 ## Profile ("api/profile"):
-URL parameters: 
+URL parameters (property): 
 - active (returns full information about the active profile with all settings)
 - all (returns information to needed to load a different profile)
 <details>
