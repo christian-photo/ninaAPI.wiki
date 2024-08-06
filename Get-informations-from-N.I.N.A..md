@@ -517,7 +517,7 @@ URL parameters:
 
 ## Imagehistory ("api/history"):
 URL parameters:
-- property: count / list (gets information about an image at the specified index)
+- property: count / list (gets information about an image at the specified index) / socket (returns additional information about captured images)
 - parameter: any integer (the index of the ImageHistoryPoint, -1 for all)
 <details>
 
@@ -543,7 +543,7 @@ URL parameters:
 }
 ```
 </td>
-  <tr>
+  </tr>
   <tr>
     <td>property=list (with specified index via parameter)</td>
     <td>
@@ -644,6 +644,40 @@ or using parameter=-1
 ```
 </td>
 </tr>
+  <tr>
+    <td>property=socket</td>
+    <td>
+
+```json
+{
+  "Response": [
+    {
+      "Event": "IMAGE-SAVE",
+      "ExposureTime": 0,
+      "Index": 0,
+      "Filter": "",
+      "RmsText": "Tot: 0.00 (0.00\")",
+      "Temperature": "NaN",
+      "CameraName": "N.I.N.A. Simulator Camera",
+      "Gain": 0,
+      "Offset": -1,
+      "Date": "2024-08-06T12:42:19.5791274+02:00",
+      "TelescopeName": "Canon 100-400mm",
+      "FocalLength": 400,
+      "StDev": 99.80919695064881,
+      "Mean": 4999.868818359375,
+      "Median": 5000,
+      "Stars": 0,
+      "HFR": 0
+    }
+  ],
+  "Error": "",
+  "Success": true,
+  "Type": "API"
+}
+```
+</td>
+  </tr>
 </table>
 </details>
 
@@ -769,7 +803,7 @@ URL parameters:
 
 ## Equipment ("api/equipment"):
 URL parameters:
-- property: camera / telescope / focuser / filterwheel / guider / dome / rotator / safteymonitor / flatdevice / switch / image / weather
+- property: camera / telescope / focuser / filterwheel / guider / dome / rotator / safteymonitor / flatdevice / switch / image / thumbnail (same as image but the dimensions are 640x480) / weather
 - parameter: the quality of the image (0-100), -1 for fullsize png
 - index: index of the image in history to return, -1 for latest
 
