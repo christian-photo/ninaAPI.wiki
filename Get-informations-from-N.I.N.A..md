@@ -660,22 +660,6 @@ URL parameters:
     <td>Sample Response</td>
   </tr>
   <tr>
-    <td>property=count</td>
-    <td>
-
-```json
-{
-  "Response": {
-    "Count": 1
-  },
-  "Error": "",
-  "Success": true,
-  "Type": "API"
-}
-```
-</td>
-  <tr>
-  <tr>
     <td>property=list</td>
     <td>
 
