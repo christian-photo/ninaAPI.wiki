@@ -1,5 +1,7 @@
 ## Profile ("api/profile"):
-URL parameters: active, all
+URL parameters: 
+- active (returns full information about the active profile with all settings)
+- all (returns information to needed to load a different profile)
 <details>
 
 <summary>Examples</summary>
@@ -654,3 +656,595 @@ URL parameters:
 - property: camera / telescope / focuser / filterwheel / guider / dome / rotator / safteymonitor / flatdevice / switch / image / weather
 - parameter: the quality of the image (0-100), -1 for fullsize png
 - index: index of the image in history to return, -1 for latest
+
+<details>
+
+<summary>Examples</summary>
+
+<table>
+  <tr>
+    <td>Sample calls</td>
+    <td>Sample Response</td>
+  </tr>
+  <tr>
+    <td>property=camera</td>
+    <td>
+
+```json
+{
+  "Response": {
+    "DewHeaterOn": false,
+    "SubSampleX": 0,
+    "DefaultOffset": 0,
+    "GainMax": 10000,
+    "CameraState": -1,
+    "XSize": 640,
+    "LiveViewEnabled": false,
+    "CanSubSample": false,
+    "SubSampleY": 0,
+    "DisplayName": "N.I.N.A. Simulator Camera",
+    "ElectronsPerADU": "NaN",
+    "GainMin": 0,
+    "CoolerOn": false,
+    "Gain": 0,
+    "Gains": [],
+    "OffsetMin": 0,
+    "BinX": 1,
+    "HasShutter": false,
+    "CanSetTemperature": false,
+    "ReadoutModes": [
+      "Default"
+    ],
+    "Battery": -1,
+    "OffsetMax": 1000,
+    "ReadoutModeForNormalImages": 0,
+    "DriverVersion": null,
+    "CoolerPower": "NaN",
+    "PixelSize": 3.8,
+    "USBLimit": 0,
+    "YSize": 480,
+    "DeviceId": "4C0BBF74-0D95-41F6-AAD8-D6D58668CF2C",
+    "USBLimitMin": 0,
+    "BayerOffsetX": 0,
+    "ExposureEndTime": "2024-08-06T12:13:03.2513401+02:00",
+    "CanGetGain": true,
+    "CanSetUSBLimit": true,
+    "SensorType": 0,
+    "USBLimitMax": 100,
+    "SubSampleWidth": 0,
+    "TemperatureSetPoint": "NaN",
+    "BinningModes": [
+      {
+        "X": 1,
+        "Y": 1
+      }
+    ],
+    "SupportedActions": [],
+    "ReadoutMode": 0,
+    "ExposureMax": 1.7976931348623157e+308,
+    "Offset": 0,
+    "BayerOffsetY": 0,
+    "Connected": true,
+    "ExposureMin": 0,
+    "SubSampleHeight": 0,
+    "CanSetGain": true,
+    "DefaultGain": 0,
+    "IsSubSampleEnabled": false,
+    "Temperature": "NaN",
+    "LastDownloadTime": 0.0059787,
+    "ReadoutModeForSnapImages": 0,
+    "Description": null,
+    "HasDewHeater": true,
+    "CanSetOffset": true,
+    "BitDepth": 16,
+    "DriverInfo": null,
+    "Name": "N.I.N.A. Simulator Camera",
+    "IsExposing": false,
+    "CanShowLiveView": true,
+    "BinY": 1
+  },
+  "Error": "",
+  "Success": true,
+  "Type": "API"
+}
+```
+</td>
+  </tr>
+  <tr>
+    <td>property=telescope</td>
+    <td>
+
+```json
+{
+  "Response": {
+    "TrackingRate": {
+      "TrackingMode": 5,
+      "CustomRightAscensionRate": null,
+      "CustomDeclinationRate": null
+    },
+    "IsPulseGuiding": false,
+    "SiteLatitude": 49.461799621582,
+    "Declination": 1.9445019937538122,
+    "GuideRateRightAscensionArcsecPerSec": 15.041068619585433,
+    "Description": null,
+    "DisplayName": "Simulator",
+    "TrackingModes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AzimuthString": "256° 57' 31\"",
+    "HoursToMeridianString": "24:00:00",
+    "PrimaryAxisRates": [
+      {
+        "Item1": 0,
+        "Item2": 8
+      }
+    ],
+    "SideOfPier": -1,
+    "DriverInfo": null,
+    "CanSetPark": true,
+    "TargetSideOfPier": null,
+    "UTCDate": "2024-08-06T10:18:48.717",
+    "Connected": true,
+    "CanMovePrimaryAxis": true,
+    "AltitudeString": "13° 26' 08\"",
+    "GuideRateDeclinationArcsecPerSec": 15.041068619585433,
+    "TargetCoordinates": null,
+    "CanFindHome": true,
+    "Azimuth": 256.958651496096,
+    "CanMoveSecondaryAxis": true,
+    "SiteLongitude": 8.17236042022705,
+    "RightAscensionString": "03:07:27",
+    "Slewing": false,
+    "SupportedActions": [],
+    "CanPulseGuide": true,
+    "Coordinates": {
+      "RA": 3.1240425363796707,
+      "RAString": "03:07:27",
+      "RADegrees": 46.86063804569506,
+      "Dec": 1.9445019937538122,
+      "DecString": "01° 56' 40\"",
+      "Epoch": 0,
+      "DateTime": {
+        "Now": "2024-08-06T12:18:48.5531348+02:00",
+        "UtcNow": "2024-08-06T10:18:48.553233Z",
+        "MinValue": "0001-01-01T00:00:00",
+        "MaxValue": "9999-12-31T23:59:59.9999999"
+      }
+    },
+    "SiteElevation": 110,
+    "SecondaryAxisRates": [
+      {
+        "Item1": 0,
+        "Item2": 8
+      }
+    ],
+    "TimeToMeridianFlip": 24,
+    "CanPark": true,
+    "SiderealTimeString": "07:53:17",
+    "CanSetPierSide": false,
+    "EquatorialSystem": 0,
+    "CanSetRightAscensionRate": true,
+    "HasUnknownEpoch": false,
+    "AtPark": false,
+    "AlignmentMode": 1,
+    "SiderealTime": 7.887960053767035,
+    "RightAscension": 3.1240425363796707,
+    "TimeToMeridianFlipString": "24:00:00",
+    "DriverVersion": null,
+    "CanSetDeclinationRate": true,
+    "CanSlew": true,
+    "Altitude": 13.4356807384605,
+    "CanSetTrackingEnabled": true,
+    "AtHome": false,
+    "TrackingEnabled": false,
+    "DeclinationString": "01° 56' 40\"",
+    "DeviceId": "ScopeSim.Telescope",
+    "Name": "Simulator"
+  },
+  "Error": "",
+  "Success": true,
+  "Type": "API"
+}
+```
+</td>
+</tr>
+  <tr>
+    <td>property=focuser</td>
+    <td>
+
+```json
+{
+  "Response": {
+    "TempComp": false,
+    "Name": "Simulator",
+    "DeviceId": "FocusSim.Focuser",
+    "SupportedActions": [],
+    "DriverInfo": "",
+    "DriverVersion": "",
+    "IsSettling": false,
+    "IsMoving": false,
+    "Position": 20000,
+    "Temperature": 0.440000000000004,
+    "StepSize": 40,
+    "Description": "",
+    "TempCompAvailable": true,
+    "Connected": true,
+    "DisplayName": "Simulator"
+  },
+  "Error": "",
+  "Success": true,
+  "Type": "API"
+}
+```
+</td>
+  </tr>
+  <tr>
+    <td>property=filterwheel</td>
+    <td>
+
+```json
+{
+  "Response": {
+    "Name": "Simulator",
+    "DriverVersion": "",
+    "SupportedActions": [],
+    "DeviceId": "FilterWheelSim.FilterWheel",
+    "DriverInfo": "",
+    "Connected": true,
+    "DisplayName": "Simulator",
+    "SelectedFilter": {
+      "_name": "Filter 1",
+      "_focusOffset": 0,
+      "_position": 1,
+      "_autoFocusExposureTime": -1,
+      "_autoFocusFilter": false,
+      "FlatWizardFilterSettings": {
+        "FlatWizardMode": 0,
+        "HistogramMeanTarget": 0.5,
+        "HistogramTolerance": 0.1,
+        "MaxFlatExposureTime": 30,
+        "MinFlatExposureTime": 0.01,
+        "MaxAbsoluteFlatDeviceBrightness": 32767,
+        "MinAbsoluteFlatDeviceBrightness": 0,
+        "Gain": -1,
+        "Offset": -1,
+        "Binning": {
+          "X": 1,
+          "Y": 1
+        }
+      },
+      "_autoFocusBinning": {
+        "X": 1,
+        "Y": 1
+      },
+      "_autoFocusGain": -1,
+      "_autoFocusOffset": -1
+    },
+    "Description": "",
+    "IsMoving": false
+  },
+  "Error": "",
+  "Success": true,
+  "Type": "API"
+}
+```
+</td>
+  </tr>
+  <tr>
+    <td>property=guider</td>
+    <td>
+
+```json
+{
+  "Response": {
+    "RMSError": {
+      "RA": {
+        "Pixel": 0,
+        "Arcseconds": 0
+      },
+      "Dec": {
+        "Pixel": 0,
+        "Arcseconds": 0
+      },
+      "Total": {
+        "Pixel": 0,
+        "Arcseconds": 0
+      },
+      "PeakRA": {
+        "Pixel": 0,
+        "Arcseconds": 0
+      },
+      "PeakDec": {
+        "Pixel": 0,
+        "Arcseconds": 0
+      }
+    },
+    "PixelScale": 0,
+    "Name": "PHD2",
+    "DeviceId": "PHD2_Single",
+    "SupportedActions": [],
+    "DriverInfo": "PHD2 Guider",
+    "DriverVersion": "1.0",
+    "CanSetShiftRate": true,
+    "CanGetLockPosition": true,
+    "Description": "PHD2 Guider",
+    "CanClearCalibration": true,
+    "Connected": true,
+    "DisplayName": "PHD2"
+  },
+  "Error": "",
+  "Success": true,
+  "Type": "API"
+}
+```
+</td>
+  </tr>
+  <tr>
+    <td>property=dome</td>
+    <td>
+
+```json
+{
+  "Response": {
+    "ShutterStatus": 0,
+    "AtHome": false,
+    "CanSetAzimuth": true,
+    "Azimuth": 180,
+    "CanPark": true,
+    "Name": "Simulator",
+    "DeviceId": "DomeSim.Dome",
+    "CanSyncAzimuth": true,
+    "CanSetPark": true,
+    "SupportedActions": [],
+    "Slewing": false,
+    "DriverVersion": "",
+    "AtPark": true,
+    "CanFindHome": true,
+    "DriverInfo": "ASCOM Dome Simulator 5.0.8\r\nDeveloped by Jon Brewster\r\nhttp://ascom-standards.org/  ",
+    "Description": "ASCOM Dome Simulator",
+    "DriverFollowing": false,
+    "DriverCanFollow": false,
+    "CanSetShutter": true,
+    "Connected": true,
+    "DisplayName": "Simulator"
+  },
+  "Error": "",
+  "Success": true,
+  "Type": "API"
+}
+```
+</td>
+  </tr>
+  <tr>
+    <td>property=rotator</td>
+    <td>
+
+```json
+{
+  "Response": {
+    "DriverInfo": "ASCOM.Simulator.Rotator",
+    "MechanicalPosition": 5,
+    "Reverse": false,
+    "DeviceId": "ASCOM.Simulator.Rotator",
+    "SupportedActions": [],
+    "Name": "Rotator Simulator .NET",
+    "DriverVersion": "6.6",
+    "Synced": false,
+    "IsMoving": false,
+    "Position": 5,
+    "StepSize": 0.75,
+    "Description": "ASCOM Rotator Driver for RotatorSimulator",
+    "CanReverse": true,
+    "Connected": true,
+    "DisplayName": "Rotator Simulator .NET"
+  },
+  "Error": "",
+  "Success": true,
+  "Type": "API"
+}
+```
+</td>
+  </tr>
+  <tr>
+    <td>property=safetymonitor</td>
+    <td>
+
+```json
+{
+  "Response": {
+    "Name": "N.I.N.A. Simulator Safety Device",
+    "DriverVersion": "",
+    "SupportedActions": [],
+    "DeviceId": "613EC0FF-87D7-4475-9352-F6F6EB1CDE75",
+    "DriverInfo": "",
+    "Connected": true,
+    "DisplayName": "N.I.N.A. Simulator Safety Device",
+    "Description": "",
+    "IsSafe": false
+  },
+  "Error": "",
+  "Success": true,
+  "Type": "API"
+}
+```
+</td>
+  </tr>
+  <tr>
+    <td>property=flatdevice</td>
+    <td>
+
+```json
+{
+  "Response": {
+    "DriverInfo": "CoverCalibrator driver version: 6.6.2.4195.",
+    "Name": "ASCOM CoverCalibrator Simulator",
+    "CoverState": 2,
+    "DeviceId": "ASCOM.Simulator.CoverCalibrator",
+    "MaxBrightness": 100,
+    "SupportedActions": [],
+    "SupportsOnOff": true,
+    "DriverVersion": "6.6",
+    "LocalizedLightOnState": "On",
+    "LightOn": true,
+    "Brightness": 100,
+    "Description": "ASCOM CoverCalibrator Simulator",
+    "SupportsOpenClose": true,
+    "LocalizedCoverState": "Closed",
+    "Connected": true,
+    "MinBrightness": 0,
+    "DisplayName": "ASCOM CoverCalibrator Simulator"
+  },
+  "Error": "",
+  "Success": true,
+  "Type": "API"
+}
+```
+</td>
+  </tr>
+  <tr>
+    <td>property=switch</td>
+    <td>
+
+```json
+{
+  "Response": {
+    "Name": "ASCOM SwitchV2 Simulator Driver",
+    "DriverVersion": "6.6",
+    "DisplayName": "ASCOM SwitchV2 Simulator Driver",
+    "SupportedActions": [
+      "OCHTag",
+      "OCHTestPowerReport"
+    ],
+    "DeviceId": "ASCOM.Simulator.Switch",
+    "DriverInfo": "Switch V2 Simulator, version: 6.6.2.4195",
+    "Connected": true,
+    "WritableSwitches": [],
+    "ReadonlySwitches": [
+      {
+        "Id": 0,
+        "Name": "Power1",
+        "Description": "Generic power switch",
+        "Value": 0
+      },
+      {
+        "Id": 1,
+        "Name": "Power2",
+        "Description": "Generic Power switch",
+        "Value": 0
+      },
+      {
+        "Id": 2,
+        "Name": "Light Box",
+        "Description": "Light box , 0 to 100%",
+        "Value": 0
+      },
+      {
+        "Id": 3,
+        "Name": "Flat Panel",
+        "Description": "Flat panel , 0 to 255",
+        "Value": 0
+      },
+      {
+        "Id": 4,
+        "Name": "Scope Cover",
+        "Description": "Scope cover control true is closed, false is open",
+        "Value": 0
+      },
+      {
+        "Id": 5,
+        "Name": "Scope Parked",
+        "Description": "Scope parked switch, true if parked",
+        "Value": 0
+      },
+      {
+        "Id": 6,
+        "Name": "Cloudy",
+        "Description": "Cloud monitor: 0=clear, 1=light cloud, 2= heavy cloud",
+        "Value": 0
+      },
+      {
+        "Id": 7,
+        "Name": "Temperature",
+        "Description": "Temperature in deg C",
+        "Value": 12
+      },
+      {
+        "Id": 8,
+        "Name": "Humidity",
+        "Description": "Relative humidity %",
+        "Value": 50
+      },
+      {
+        "Id": 9,
+        "Name": "Raining",
+        "Description": "Rain monitor, true if raining",
+        "Value": 0
+      }
+    ],
+    "Description": "ASCOM SwitchV2 Simulator Driver."
+  },
+  "Error": "",
+  "Success": true,
+  "Type": "API"
+}
+```
+</td>
+  </tr>
+  <tr>
+    <td>property=image (base64 encoded jpg with quality 1)</td>
+    <td>
+
+```json
+{
+  "Response": "/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAP//////////////////////////////////////////////////////////////////////////////////////wAALCAHgAoABAREA/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/9oACAEBAAA/AGUtFFJS0UUUUUUUUlLSUtJS0UUlLRSUtFJS0UUlLRRSUtFFJS0UUlLRRRRRSUtFFJS0UUUlLRRRRRRRSUtFFFFFFJS0lLRSUtFFJS0lLRSUtFFFFFFFFFFFFJRRS0UUlLRRSUUtFFFJS0UUlLRRRRRRSUtFJS0UUUlLRRSUtFFFJS0UUUlLSUUtFFFFJS0UlLRSUtJS0lFLRRRSUtFFFFJS0UlLRRSUtFJS0UUlLSUtFFFFFFJS0UUUlLSUtFFJS0lLRSUUtJS0UlLRRRRRRRRRRSUtFFFFJS0lLRSUtFJS0UUUUlLRRRSUtJS0lLRRRSUtJS0UUUUUUUUUUlFLSUtFJS0UlLRRSUtFFFFFJS0lFLRRRRRSUUtFFJRS0UUUUUUUlLRRRRSUtFFFJS0lLRRRRRSUUtFFFFFFFFJS0UUUUUUlLRRRRSUtFFFFFJRS0UlLRSUUtJS0lLSUtFJS0UUUUUUUUUUUUUUlLRRRRRSUtFFFFFFJS0UUUUUUUUUUlLRRRRSUUUUtJRS0UUUlLRSUtFFFFFFFFFJS0UUUUUUUlLRRRSUtFFFFFFFFFFFFFFFFFJS0lLRSUtFFFJS0lLRRSUtFJS0UUUUUlLRRRSUUtFFFFFFFFFFJRS0lFLRSUtFFFFJS0UUUUUUlLSUtJS0lLSUUtFFFFFFFFFJRS0UUlLRRRSUtFJRS0UUUUUUlLSUtFFJS0UUUlFLRRSUtFFFFFJS0UlFLRRRSUtJRS0UUlFLRRRRRRSUtFFFJS0UlLRRRSUtFFJS0UlFLRSUUtFFJS0UUUUUUUUUUlLRSUtFJRS0UUlLRRSUtJS0UUUUUUUUUUUlFLSUtFFFFFJS0lLSUtJS0UUlLSUtFFFFFFFFJS0UUUlLRRSUtFFFJS0UUUUUUUlFLSUtFFJRRS0UUUUUlLRRRRSUtJRS0UUUUlLRRRSUtJS0UUUlLRRRRSUUtFFFFFJS0UlFLRRRRRSUtFJS0UlLRSUtFFFJS0UUlLRSUtJS0UlLRSUtFJS0UUUUlLRRRRSUtFFJS0lLRSUtFFFFFFFJS0lLRRSUtJS0UUlFLSUtFFJS0UUlLRSUtFFFFFFFFFFFFFFFFFFFFFJS0lLRRRRRRRRRRSUUtFFFFFFFFFFJS0UUUUUUUUUUUlLRRRRRRRSUtFFFJS0UUUUUUUUUUUUlLSUtFFFFFFFJS0UlLRRSUtFJS0UUUlLRRRRSUtFFFJS0lLSUtFFFFFJS0UUUUUUUlLRSUUUtFJS0UUUlLRRSUtFFFJS0UlLRRRRRRRRRSUtJRS0UlFLSUtFFFFFFJS0UUUUUUUUUUUUUlLRRRSUUtJS0UUlFFLRRRRRRSUtFFFFFFJS0UlLRRRSUtFFFJS0UUUUUUUlLRRRSUtFFJRRS0UlFLSUUUUUtJRS0UlLRRRRSUUtJRRS0UUUUUUUUUUUUUUUUUUUUUlLRSUtJS0lFLSUtFFJS0UUUlLRRRRSUtJRRS0UUUUUlLRRSUtFFFFJRRS0UUlLSUtFFFFJRS0UUlLRSUtJS0lFLRSUtFFFFFJS0UUUUUUUUUlFLRSUtFFFFFFFFFJS0UUUUUlLRRRRRRRSUtFFFFFFFJS0UUUUUlLRSUtFFJS0lLRRSUtFFJRS0UUUUUUUUUUUUUlFLSUtFFFFFFFFJRS0UUlLRRRRSUtFFJS0UUUUUlLRRRSUtFFFFFFFFFJS0UUlLRRRSUtFJRRRS0lLRRRSUtFJS0UUUUUUlLRSUtFFFFFFFFFJS0UlFLRRRRRRSUtFFFJS0UUlLRRRRRRRRRSUUUUtJRRS0UUUlLRRRRRRRSUtFFFJRS0UlLRRRRRRSUUtFFFFFFFFFFFFJRS0lLRRRSUUtFJRRS0UUUUlLRRRRRSUUUtFFFFFFFFFJS0UlLRSUtFFFFJS0UUUUUlLRRRRRRSUtJS0UlLRRRSUtJRS0UUUUUlLRRRRRRRRSUtJS0UlLRRRRRSUtFJS0lFLRRRRRRRRSUtFFJS0UUUUlFFLSUUUtFFFFFFFFFFFFJS0UUlLSUtFFFFFJS0UlLRRRRRRRSUtFFFFFFFFFFFFFFFJRS0lLSUUtFFJRS0UUUUUUUUUUUUUUlLSUtJS0UlLRRRRSUtFFJS0lLRRRSUtFFFFJS0UlLRRRRRRSUtFFFFFJS0UUUUUUUUlLRRSUtFFFFJS0UUUUUUlLRRRSUUUtFJRS0UUUUlLRRRSUtJS0lLSUtFJRRRS0lLRSUUtFFFFFJS0UUUUUUUUUUUUUUUUUUUUUUUUlLRRSUtJS0UlLRRRRRSUtJRS0lFLRRRRRRRRRRRRRRRRRSUtFJRS0lLRRSUUUtFFFFFFJRS0lLRSUtFFFFFFFFFFFFJS0UlLRRRRSUtFJS0UUUUlLRRRRRSUtFFFFFFFJS0lFLSUUtJRS0UlLRRSUtFFFJS0lLRSUtFJS0lLRRRRSUUtFFFJRRS0UUlFLRRRRRRRRSUtFJS0UlLRRSUtJRS0UUUUUlLSUtJS0lLSUtFFJRRRS0UUUUUUUUlLRRSUUtFFFJRS0UUUlLRRRRRRRRRSUUtFJS0lLSUtFFFJS0UUUUUUUlLRSUtFFFJS0lLRRRRRRRSUUUUUtFJS0UUUlLRRRSUtFFFJS0UUUUlLRRSUtFFJS0UUlLSUtFFFFFFFFJS0UUUUUUlLSUtFFFJS0UUUUUUUUUUUUUlLRRRSUtJS0lFLRRRRRRSUtFFFFJRS0UUUUUlFFLSUtFFFFFJS0UUUUUUlLSUtJS0UUUUlLRRRSUUtJS0lLRRRRRRRRRSUtFFFFFFFFFFFFJS0UUlLRRSUtFFFJS0lLRRRRSUtFJS0UUUUUUUUUlFFFLRSUtFFFFFFFFFJS0UUUlFLRSUtFJS0UUlLRRRRRRRRRRRSUtFJS0lLRRRRSUtJS0lFLRSUtFFFFFFFFFFFFJS0UUUlLSUUtFFFFJS0UUUUUUUUUUUlLRRRRRRSUtFFFFFFFFFJS0lLRRRSUtJRRS0UUUUUUUUUUUUUUUUlLRSUUtFJS0UUUlFLRRRRSUtFFFJRS0UUUUUlLRRRRSUUtFFJS0lLRRRSUtFFFFFFFFFFFFFFFJS0UUUUlLRRRSUtFFJS0UUUUlLRSUtFJRS0UlLSUtFFJS0lFLRSUtFFFFFFFFFFFFFFFJS0lLRRRRSUUUtFFFJRRS0UUUUUlLRRSUUtFFFFJS0lLRRSUtFJRS0UUlLSUtJS0UUUUUUUUUUlFLRSUtJRS0lLRRRRRRRRRRSUtFFJS0UUlLRSUtFFJS0UlLSUUUUtFFFFJS0UlLRRRRRRSUtFJS0UUUlLRRSUtFFFFFFFFFFFJS0UlLSUUtFFFJS0UUUlLRRRRRSUtFFFFFFJS0UUlLSUtFFJRS0UUlLRSUtFFFFFFFJRS0UlLSUtFJS0UUUUUUlLRRRRRSUtFFFFFFFFFFFFJS0UUlLRRSUUtJS0UUUlLSUUtJS0UUlLRRRRRRRRRRRRSUtJRS0UUUUUlLRRSUtFJS0lLRSUtFFFJS0UUUUUUUUUlLRRRRSUtFFFFJRS0lLRRRSUtJS0UUUUUUUUUUlLRRRSUUtJRS0UUUUlLRSUtJS0UUlLRRRSUUUtJS0UUUUUUUUUUUUUUUlLRRRRSUUtJRS0UUUUUUUlFLRRRRSUtFFFFFFFFFFFJS0UUUUUUUUUUUUUUUlLRRRRRRRRSUUtFFFFFJS0UUUUUlFFLRSUtFFFFFFJS0lLRRRSUtFJS0UlLRSUtFJS0UUUUlLSUtFFFFFJS0UlLSUtFFFJS0lLRRRRRRRSUtJS0UUUUUUUUUUUUUUUUUUUlFLRSUtFJS0UUUlLSUtFJS0UUlLRRRRRRRSUUtFFFFFFFFJS0UUUlLSUUUtFFFFFFJS0UUUlFLRRRRRRRRRSUUUtJRRS0UUlFLRSUUtFFFJS0UlFLRRRRRRRRSUUtFFFFFJRS0UUUUUUUUUlFFLSUtJS0lLRSUtFJS0UUlLRRRRRRRSUUUtJS0UlLRRRSUUtFFFFFFFFJS0UlLRRRRRSUtJS0lFLRRSUtFFFFFFJS0UlLRSUUUtFFFFFJS0lLRRRRRRSUtJS0UUUUUUUUUUUUUUUUlLRRRRSUtJS0UlLSUtFFFFFFFFJRS0UUlLRRRRRRRRRRRRSUtJS0UUUUUUUUlLRRSUtJS0lLRRRRRRRRSUtFFFJRS0UUUUlLSUtFFFJS0lLRRSUUtJRS0UUUUUlLRRRRRRRRRRSUtFJS0UlLRSUtJS0UlLRRSUtJS0lLRRSUtFFFFFFFFFFJRRRS0UlLRRRRRRSUUUUUtFJRS0lLRRRSUtFFFJRS0UUUlLSUUUUtFFFFFJS0UUlLRRRRRRSUtFFFFFFFFFFFFFFJS0UUUlLRSUtFFFFFFFFFFFFFFFJS0UUUUlLRSUtJS0UUUUUUlLSUtFFFFFFFFJS0UUlLSUtFFFFJS0UlLRRRRSUtJS0lLRRSUtFFFJS0lFLRRSUtJS0lLRRRRRRSUtFFFFFFFFFJS0UUUUlLRSUtJS0UlLRRSUtFFFFFFJS0UUUUUUUUUUlLRRRRRRRRRSUtFFJRS0UUlLRRRSUtFJS0UUUlLRRRRRRRRRRRRRRRRRRSUUUtFFFJS0UlLRRRRRSUtFFFFJRS0lLRRRRRSUUtFFJS0UUUUUlLSUtFFFFJS0UUlLSUtJS0UlLRRRSUtFFFFJS0UUUUUlLRRRRRRRRRRSUtFFJS0UUlLRRSUtJRRRS0UUUlLRRSUtFJRS0UUUUUlLRRSUtFFFFFFJS0UlLSUUtFFFFJS0UUUUUUUlFLRRRRRSUtFJS0UUlLRSUUtJS0lLSUUtFFFFJS0UUUUUUUUUUUUUUUUUlFLRRRRRRSUtJS0UUUUUUlLRRRRRRRRRRRRRRRSUtFFJRS0UUUUUUUlFLRSUtFJS0UlLSUtFFFFFFFFJS0UUUUUlLRRRRSUtFFFJS0lLSUUtFFJS0lFLRSUtFFFFFFFFFFJS0UUUUUUUUUlLRRRRSUtFFJS0UUUlLRRSUtFFJS0lLRRRSUtJRRS0UUUlLRRSUtFFFFFFJRS0UUUUlLRRSUtFFFFFFFFFFFFFFFFJRRS0lLSUtFFJS0lFLRRRRSUtFFFFJS0lLRRRRRSUtFFJS0UUUUUlLRRRRRSUtFFFFJS0lLRSUtFJS0UUUUUlLRRRSUtFFFFFFFFFFFJS0UUUUUUUUlLSUtFFJS0UUUUUUlLRRRRRSUtJS0UUUUlLSUUtFFFFFFFFJRS0UUUUUUlFLSUUtFFFJS0lLRRSUtFFFJS0lLSUtFFFFFJS0UUlLRSUtFFFFFFJS0UUUUUlLRRRRRSUUtJRS0UUlLSUtFJS0lLRSUUtFFFJS0lLSUtFFFFFFJS0UUUUUUlLRSUtFJS0UlLSUtFFJRS0lFLRRRRRRRRSUUUtFJS0UUUlLRRRRRRRRRX/9k=",
+  "Error": "",
+  "Success": true,
+  "Type": "API"
+}
+```
+</td>
+  </tr>
+  <tr>
+    <td>property=weather</td>
+    <td>
+
+```json
+{
+  "Response": {
+    "Humidity": 52,
+    "DriverVersion": "1.0",
+    "DriverInfo": "NINA internal OpenWeatherMap API client",
+    "SupportedActions": [],
+    "StarFWHM": "NaN",
+    "SkyQuality": "NaN",
+    "WindGust": "NaN",
+    "SkyBrightness": "NaN",
+    "SkyTemperature": "NaN",
+    "WindSpeed": 1.5,
+    "AveragePeriod": 0,
+    "CloudCover": 30,
+    "RainRate": "NaN",
+    "Temperature": 25.560000000000002,
+    "Name": "OpenWeatherMap",
+    "Description": "Uses OpenWeatherMap's Current Weather API. Weather data is refreshed every 10 minutes.",
+    "DeviceId": "NINA.OpenWeatherMap.Client",
+    "DewPoint": 15.158650029965683,
+    "WindDirection": 136,
+    "Connected": true,
+    "DisplayName": "OpenWeatherMap",
+    "Pressure": 1012
+  },
+  "Error": "",
+  "Success": true,
+  "Type": "API"
+}
+```
+</td>
+  </tr>
+</table>
+</details>
