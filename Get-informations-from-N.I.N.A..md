@@ -19,35 +19,11 @@ URL parameters (property):
 {
   "Response": [
     {
-      "Name": "ZWO ASI 120mm",
-      "IsActive": false,
-      "Id": "e80dfa8b-f7b1-4f23-8a0f-265feffeed91",
-      "Location": "C:\\Users\\<Username>\\AppData\\Local\\NINA\\Profiles\\e80dfa8b-f7b1-4f23-8a0f-265feffeed91.profile",
-      "LastUsed": "2024-08-05T14:14:17.675386+02:00",
-      "Description": "TPPA"
-    },
-    {
-      "Name": "Canon 100-400mm",
-      "IsActive": false,
-      "Id": "3468d613-b966-4ad9-a443-23485bd64e2b",
-      "Location": "C:\\Users\\<Username>\\AppData\\Local\\NINA\\Profiles\\3468d613-b966-4ad9-a443-23485bd64e2b.profile",
-      "LastUsed": "2024-08-05T14:14:07.2844246+02:00",
-      "Description": ""
-    },
-    {
       "Name": "Samyang 135mm",
       "IsActive": false,
       "Id": "4c12df08-d16a-4156-a545-4bb6cde1c237",
       "Location": "C:\\Users\\<Username>\\AppData\\Local\\NINA\\Profiles\\4c12df08-d16a-4156-a545-4bb6cde1c237.profile",
       "LastUsed": "2024-08-05T14:11:43.0232093+02:00",
-      "Description": ""
-    },
-    {
-      "Name": "Meade 752mm",
-      "IsActive": false,
-      "Id": "541c2a2a-08f7-44d0-80d1-12fe949b1e13",
-      "Location": "C:\\Users\\<Username>\\AppData\\Local\\NINA\\Profiles\\541c2a2a-08f7-44d0-80d1-12fe949b1e13.profile",
-      "LastUsed": "2024-08-05T14:11:35.230297+02:00",
       "Description": ""
     },
     {
