@@ -521,7 +521,7 @@ list doesn't include gain and exposureTime, but socket does
 }
 ```
 </td>
-  </tr>
+  <tr>
   <tr>
     <td>property=list (with specified index via parameter)</td>
     <td>
@@ -620,8 +620,8 @@ or using parameter=-1
   "Type": "API"
 }
 ```
-</td>
-</tr>
+<td>
+<tr>
   <tr>
     <td>property=socket</td>
     <td>
@@ -775,7 +775,7 @@ URL parameters:
 }
 ```
 </td>
-</tr>
+<tr>
 </table>
 </details>
 
@@ -877,7 +877,7 @@ URL parameters:
 }
 ```
 </td>
-  </tr>
+  <tr>
   <tr>
     <td>property=telescope</td>
     <td>
@@ -980,7 +980,7 @@ URL parameters:
 }
 ```
 </td>
-</tr>
+<tr>
   <tr>
     <td>property=focuser</td>
     <td>
@@ -1010,7 +1010,7 @@ URL parameters:
 }
 ```
 </td>
-  </tr>
+  <tr>
   <tr>
     <td>property=filterwheel</td>
     <td>
@@ -1062,7 +1062,7 @@ URL parameters:
 }
 ```
 </td>
-  </tr>
+  <tr>
   <tr>
     <td>property=guider</td>
     <td>
@@ -1111,7 +1111,7 @@ URL parameters:
 }
 ```
 </td>
-  </tr>
+  <tr>
   <tr>
     <td>property=dome</td>
     <td>
@@ -1147,7 +1147,7 @@ URL parameters:
 }
 ```
 </td>
-  </tr>
+  <tr>
   <tr>
     <td>property=rotator</td>
     <td>
@@ -1177,7 +1177,7 @@ URL parameters:
 }
 ```
 </td>
-  </tr>
+  <tr>
   <tr>
     <td>property=safetymonitor</td>
     <td>
@@ -1201,7 +1201,7 @@ URL parameters:
 }
 ```
 </td>
-  </tr>
+  <tr>
   <tr>
     <td>property=flatdevice</td>
     <td>
@@ -1233,7 +1233,7 @@ URL parameters:
 }
 ```
 </td>
-  </tr>
+  <tr>
   <tr>
     <td>property=switch</td>
     <td>
@@ -1322,7 +1322,7 @@ URL parameters:
 }
 ```
 </td>
-  </tr>
+  <tr>
   <tr>
     <td>property=image</td>
     <td>
@@ -1373,6 +1373,6 @@ URL parameters:
 }
 ```
 </td>
-  </tr>
+  <tr>
 </table>
 </details>
