@@ -39,9 +39,9 @@ Example:
    "Success": true,
    "Type": "API"
 }
-
+```
 or 
-
+```json
 {
    "Response": {
       "Event": "IMAGE-SAVE",
