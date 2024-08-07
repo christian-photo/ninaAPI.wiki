@@ -495,6 +495,8 @@ URL parameters (property):
 URL parameters:
 - property: count / list (gets information about an image at the specified index) / socket (returns additional information about captured images)
 - parameter: any integer (the index of the ImageHistoryPoint, -1 for all)
+
+list doesn't include gain and exposureTime, but socket does
 <details>
 
 <summary>Examples</summary>
