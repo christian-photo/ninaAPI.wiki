@@ -1,3 +1,5 @@
+The v1 websocket, for the v2 websocket see [here](https://github.com/christian-photo/ninaAPI/wiki/V2#websocket)
+
 URL: ```ws://<ip>:<port>/socket```
 
 ## Possible Events:
