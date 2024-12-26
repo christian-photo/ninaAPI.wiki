@@ -6,31 +6,8 @@ This is a plugin for an API for the imaging software [Nighttime imaging 'n' astr
 - [Here](https://github.com/rennmaus-coder/ninaAPI/wiki/Control-N.I.N.A.) you can see, how you can do things with N.I.N.A.
 
 ## V2 - Recommended
-V2 is a restructred version of V1, with some new features. It is recommended to be used instead of V1. The documentation for V2 can be found [here](https://github.com/rennmaus-coder/ninaAPI/wiki/V2)
+V2 is a restructured version of V1, with some new features. It is recommended to be used instead of V1. The documentation for V2 can be found [here for the api](https://bump.sh/christian-photo/doc/advanced-api) and [here for the websocket](https://bump.sh/christian-photo/doc/advanced-api-websockets)
 
 ---
 
 if no compression is specified, all images are sent as png (base64 encoded), else they are sent as jpg (base64 encoded)
-
-All response bodies have one of the following formats: 
-```json
-{
-  "Response": {},
-  "Error": "",
-  "StatusCode": 200,
-  "Success": true,
-  "Type": "API"
-}
-```
-or if the Response is a collection
-```json
-{
-  "Response": [],
-  "Error": "",
-  "StatusCode": 200,
-  "Success": true,
-  "Type": "API"
-}
-```
-
-The Type is either "API" or "SOCKET"
