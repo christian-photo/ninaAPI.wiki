@@ -6,7 +6,7 @@ This is a plugin for an API for the imaging software [Nighttime imaging 'n' astr
 - [Here](https://github.com/rennmaus-coder/ninaAPI/wiki/Control-N.I.N.A.) you can see, how you can do things with N.I.N.A.
 
 ## V2 - Recommended
-V2 is a restructured version of V1, with some new features. It is recommended to be used instead of V1. The documentation for V2 can be found [here for the api](https://bump.sh/christian-photo/doc/advanced-api) and [here for the websocket](https://bump.sh/christian-photo/doc/advanced-api-websockets)
+V2 is a restructured version of V1, with some new features. It is recommended to be used instead of V1. The documentation for V2 (Plugin version >=2.1.0.0) can be found [here for the api](https://bump.sh/christian-photo/doc/advanced-api) and [here for the websocket](https://bump.sh/christian-photo/doc/advanced-api-websockets)
 
 ---
 
