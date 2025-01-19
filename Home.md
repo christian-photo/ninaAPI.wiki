@@ -1,12 +1,12 @@
 Welcome to the ninaAPI wiki!
 This is a plugin for an API for the imaging software [Nighttime imaging 'n' astronomy](https://nighttime-imaging.eu/)
 
-## V1 - Will be deprecated in the near future
+## V1 - Removed in 2.1.2.0
 - [Here](https://github.com/rennmaus-coder/ninaAPI/wiki/Get-information-from-N.I.N.A.) you can see, how you can get information from N.I.N.A.  
 - [Here](https://github.com/rennmaus-coder/ninaAPI/wiki/Control-N.I.N.A.) you can see, how you can do things with N.I.N.A.
 
 ## V2 - Recommended
-V2 is a restructured version of V1, with some new features. It is recommended to be used instead of V1. The documentation for V2 (Plugin version >=2.1.0.0) can be found [here for the api](https://bump.sh/christian-photo/doc/advanced-api) and [here for the websocket](https://bump.sh/christian-photo/doc/advanced-api-websockets)
+V2 is a restructured version of V1, with some new features. The documentation for V2 (Plugin version >=2.1.0.0) can be found [here for the api](https://bump.sh/christian-photo/doc/advanced-api) and [here for the websocket](https://bump.sh/christian-photo/doc/advanced-api-websockets)
 
 ---
 
