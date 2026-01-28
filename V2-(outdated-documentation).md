@@ -2,7 +2,7 @@
 http://<ip>:<port>/v2/
 ```
 
-#### This documentation is outdated for plugin version >= 2.1.0.0 The new documentation is available [here (api)](https://bump.sh/christian-photo/doc/advanced-api) and [here (websockets)](https://bump.sh/christian-photo/doc/advanced-api-websockets)
+## This documentation is outdated for plugin version >= 2.1.0.0 The new documentation is available [here (api)](https://christian-photo.github.io/github-page/projects/ninaAPI/v2/doc/api) and [here (websockets)](https://github.com/christian-photo/ninaAPI/wiki/Websocket-V2)
 
 ## Version
 ```
