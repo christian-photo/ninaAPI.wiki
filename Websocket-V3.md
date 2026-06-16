@@ -1,5 +1,3 @@
-# Websocket V3
-
 The plugin ships 2 different websockets:
 
 - [Event Websocket](WebsocketV3.md#event-websocket): `ws://localhost:1888/v3/ws/events`
@@ -8,13 +6,13 @@ The plugin ships 2 different websockets:
 > [!IMPORTANT]
 > If SSL enabled the protocol switches to `wss://`. Also, websockets too require basic auth if it is enabled
 
-## Event Websocket
+# Event Websocket
 
 The event websocket is used to receive events from NINA. The events are sent as JSON objects and separated into several channels.
 You can choose to subscribe to or unscribe from a channel by sending a `Subscribe` or `Unsubscribe` message to the websocket.
 By default, you are subscribed to all channels **except** the `<device>InfoUpdate` channels.
 
-### Format
+## Format
 
 Events have the following format:
 
@@ -29,7 +27,7 @@ Events have the following format:
 
 Required is only the `Event` field. The `Data` field is optional and can contain supplementary data.
 
-### Events
+## Events
 
 There are in total 82 distinct events:
 
@@ -118,7 +116,7 @@ There are in total 82 distinct events:
 | `TsContainerStopped`          | `TargetScheduler`         | Ts container stopped                        | [See Headers](https://tcpalmer.github.io/nina-scheduler/adv-topics/pub-sub.html#container-stopped)                         |
 | `TsTargetComplete`            | `TargetScheduler`         | Ts target complete                          | [See Headers](https://tcpalmer.github.io/nina-scheduler/adv-topics/pub-sub.html#completing-a-target)                       |
 
-### Channels
+## Channels
 
 There are in total 21 different channels:
 
