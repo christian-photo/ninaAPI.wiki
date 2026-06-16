@@ -141,3 +141,15 @@ There are in total 21 different channels:
 - `SafetyInfoUpdate`
 - `SwitchInfoUpdate`
 - `WeatherInfoUpdate`
+
+# Mount Control Websocket
+
+This websocket allows you to directly control the mount. It expects payloads every 2 seconds before it automatically shuts off.
+
+## Payload
+```json
+{
+  "Direction": "East" / "West" / "North" / "South",
+  "Rate": <double>
+}
+```
